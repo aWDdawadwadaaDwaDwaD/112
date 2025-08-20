@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>112 — Links</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: url('./IMG_5752.jpg') no-repeat center center fixed;
+      background-size: cover;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    .overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.55);
+      backdrop-filter: blur(6px);
+      z-index: 0;
+    }
+
+    .card {
+      position: relative;
+      z-index: 1;
+      text-align: center;
+      background: rgba(255,255,255,0.07);
+      padding: 2rem;
+      border-radius: 20px;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.6);
+      backdrop-filter: blur(10px);
+      width: 90%;
+      max-width: 420px;
+      animation: fadeIn 1.2s ease;
+    }
+
+    .avatar {
+      width: 110px;
+      height: 110px;
+      border-radius: 50%;
+      margin-bottom: 1rem;
+      border: 3px solid #7c5cff;
+      box-shadow: 0 0 25px #7c5cff;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 2rem;
+      font-weight: 700;
+      background: linear-gradient(90deg, #7c5cff, #22d3ee);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    p.bio {
+      color: #ddd;
+      margin: .5rem 0 1.5rem;
+      font-size: 1rem;
+    }
+
+    .links {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .link {
+      padding: 0.9rem;
+      border-radius: 12px;
+      background: linear-gradient(90deg, #7c5cff, #22d3ee);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+      transition: transform .2s ease, box-shadow .2s ease;
+    }
+
+    .link:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 0 25px #22d3ee;
+    }
+
+    footer {
+      margin-top: 1.5rem;
+      font-size: 0.75rem;
+      color: #bbb;
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(20px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+  </style>
+</head>
+<body>
+  <div class="overlay"></div>
+  <div class="card">
+    <img src="https://via.placeholder.com/110" alt="Avatar" class="avatar">
+    <h1>112</h1>
+    <p class="bio">✨ Welcome to my world — gamer, creator, and chaos enjoyer ✨</p>
+
+    <div class="links">
+      <a href="#" class="link">🎮 Twitch</a>
+      <a href="#" class="link">▶️ YouTube</a>
+      <a href="#" class="link">🐦 Twitter</a>
+      <a href="#" class="link">📸 Instagram</a>
+    </div>
+
+    <footer>
+      © 2025 112 — All Rights Reserved
+    </footer>
+  </div>
+</body>
+</html>
